@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "458080871792",
+    "project_id": "vetgo-db5fa",
+    "storage_bucket": "vetgo-db5fa.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:458080871792:android:3ae432686840eed7bf1bb5",
+        "android_client_info": {
+          "package_name": "com.capstone.vetgo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBUMZPn6RlZ1eMSLQGQ0-lKGzluemdqgFs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:458080871792:android:506ac0fdf57864e3bf1bb5",
+        "android_client_info": {
+          "package_name": "com.jonathan.vetgo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBUMZPn6RlZ1eMSLQGQ0-lKGzluemdqgFs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
